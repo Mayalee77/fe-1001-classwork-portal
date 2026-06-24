@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHI1293 中国与世界文明的未来前景 (1001)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Zhi+Mang+Xing&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --ink-black: #1a1a1a;
+            --imperial-red: #d62828;
+            --gold: #b08d57;
+            --paper-white: #ffffff;
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --museum-bg: url('NQLn0EvA8S.jpg');
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Serif SC', serif;
+            background-color: var(--paper-white);
+            color: var(--ink-black);
+            overflow-x: hidden;
+            position: relative;
+            background-image:
+                linear-gradient(to bottom, rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+                var(--museum-bg);
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            transition: background-color 0.45s ease, color 0.45s ease;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(circle at 14% 18%, rgba(176, 141, 87, 0.1), transparent 24%),
+                radial-gradient(circle at 84% 10%, rgba(26, 26, 26, 0.06), transparent 22%),
+                linear-gradient(180deg, rgba(255,255,255,0.88), rgba(255,255,255,0.62));
+            opacity: 0.35;
+            pointer-events: none;
+            z-index: -2;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(176, 141, 87, 0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(176, 141, 87, 0.045) 1px, transparent 1px);
+            background-size: 96px 96px;
+            mask-image: linear-gradient(to bottom, rgba(0,0,0,0.72), transparent 88%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .theme-toggle {
+            position: fixed;
+            top: 24px;
+            right: 24px;
+            z-index: 120;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.8rem 1rem;
+            border-radius: 999px;
+            border: 1px solid rgba(176, 141, 87, 0.18);
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 14px 34px rgba(32, 25, 14, 0.08);
+            color: #2a241d;
+            transition: background 0.35s ease, border-color 0.35s ease, color 0.35s ease, transform 0.25s ease;
+        }
+
+        .theme-toggle:hover {
+            transform: translateY(-2px);
+        }
+
+        .theme-toggle-icon {
+            width: 34px;
+            height: 34px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 999px;
+            background: linear-gradient(135deg, rgba(176, 141, 87, 0.18), rgba(255,255,255,0.72));
+            color: #73572d;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
+        }
+
+        .theme-toggle-text {
+            font-size: 11px;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .theme-stars {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: -3;
+            opacity: 0;
+            transition: opacity 0.45s ease;
+            overflow: hidden;
+        }
+
+        .theme-stars span {
+            position: absolute;
+            display: block;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(255,255,255,0.95), rgba(145, 193, 255, 0.28) 62%, transparent 74%);
+            animation: starFloat linear infinite, starTwinkle ease-in-out infinite;
+            box-shadow: 0 0 14px rgba(131, 180, 255, 0.18);
+        }
+
+        @keyframes starFloat {
+            0% { transform: translate3d(0, 0, 0); }
+            50% { transform: translate3d(14px, -18px, 0); }
+            100% { transform: translate3d(-10px, -36px, 0); }
+        }
+
+        @keyframes starTwinkle {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
+        }
+
+        .hero-shell {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-shell::before {
+            content: "";
+            position: absolute;
+            width: 460px;
+            height: 460px;
+            right: -160px;
+            top: -160px;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(176, 141, 87, 0.09), transparent 68%);
+            filter: blur(14px);
+        }
+
+        .hero-shell::after {
+            content: "";
+            position: absolute;
+            width: 320px;
+            height: 320px;
+            left: -100px;
+            bottom: -140px;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(176, 141, 87, 0.08), transparent 72%);
+        }
+
+        .hero-panel {
+            position: relative;
+            background: linear-gradient(180deg, rgba(255,255,255,0.82), rgba(251,249,244,0.62));
+            border: 1px solid rgba(176, 141, 87, 0.14);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 24px 64px rgba(43, 34, 19, 0.06);
+            border-radius: 20px;
+            padding: 2.8rem;
+            overflow: hidden;
+            transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .hero-panel::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 20px;
+            padding: 1px;
+            background: linear-gradient(180deg, rgba(176, 141, 87, 0.18), rgba(255,255,255,0.02), transparent 78%);
+            -webkit-mask:
+                linear-gradient(#fff 0 0) content-box,
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .shufa-title {
+            font-family: 'Zhi Mang Xing', cursive;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            color: var(--imperial-red);
+            text-shadow: 0 10px 24px rgba(214, 40, 40, 0.12);
+        }
+
+        .museum-rule {
+            width: 72px;
+            height: 1px;
+            background: linear-gradient(to right, rgba(176, 141, 87, 0.8), transparent);
+        }
+
+        .hero-body {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .hero-copy {
+            position: relative;
+            z-index: 1;
+            max-width: 980px;
+        }
+
+        .hero-main {
+            display: flex;
+            align-items: flex-start;
+            gap: 2rem;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .hero-description {
+            max-width: 720px;
+        }
+        .teacher-meta {
+            margin-top: 0.45rem;
+            font-size: 0.98rem;
+            color: rgba(45, 43, 39, 0.76);
+        }
+        .teacher-meta strong {
+            font-size: 1.25rem;
+            color: #1a1a1a;
+            letter-spacing: 0.01em;
+        }
+        .teacher-meta a {
+            color: var(--imperial-red);
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: lowercase;
+        }
+
+        .glass-card {
+            background:
+                linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,248,244,0.96));
+            border: 1px solid rgba(176, 141, 87, 0.14);
+            box-shadow: 0 10px 24px rgba(29, 19, 7, 0.045);
+            transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+            border-radius: 16px;
+            min-height: 320px;
+            overflow: hidden;
+            transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease, background 0.4s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(176, 141, 87, 0.3);
+            transform: translateY(-6px);
+            box-shadow: 0 18px 42px rgba(40, 30, 14, 0.08);
+        }
+
+        .yinzhang {
+            font-family: 'Zhi Mang Xing', cursive;
+            border: 1.5px solid var(--imperial-red);
+            color: var(--imperial-red);
+            padding: 2px 8px;
+            font-weight: bold;
+        }
+
+        .gradient-text {
+            position: relative;
+            display: inline-block;
+            color: #7e6338;
+            text-shadow: 0 0 1px rgba(255,255,255,0.3), 0 8px 20px rgba(176, 141, 87, 0.18);
+            animation: titlePulse 3.8s ease-in-out infinite;
+        }
+
+        @keyframes titleSweep {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 240% 50%; }
+        }
+
+        @keyframes titlePulse {
+            0%, 100% { filter: drop-shadow(0 6px 14px rgba(176, 141, 87, 0.12)); }
+            50% { filter: drop-shadow(0 10px 24px rgba(176, 141, 87, 0.22)); }
+        }
+
+        .group-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1.25rem;
+        }
+
+        .gallery-wall {
+            position: relative;
+            padding: 0.85rem 0 0;
+            background: transparent;
+            overflow: visible;
+        }
+
+        .gallery-wall::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(90deg, rgba(176, 141, 87, 0.08) 1px, transparent 1px);
+            background-size: calc(20% - 1rem) 100%;
+            opacity: 0.12;
+            pointer-events: none;
+        }
+
+        .gallery-wall::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-top: 1px solid rgba(176, 141, 87, 0.1);
+            pointer-events: none;
+        }
+
+        .section-card {
+            background: transparent;
+            border: 0;
+            box-shadow: none;
+            backdrop-filter: none;
+            border-radius: 0;
+        }
+
+        .floating-badge {
+            background: rgba(255,255,255,0.58);
+            border: 1px solid rgba(176, 141, 87, 0.16);
+            box-shadow: 0 8px 20px rgba(30, 25, 15, 0.04);
+            backdrop-filter: blur(14px);
+        }
+
+        .label-capsule {
+            font-size: 11px;
+            letter-spacing: 0.26em;
+            text-transform: uppercase;
+            color: rgba(26, 26, 26, 0.42);
+        }
+
+        .modal-hidden {
+            display: none !important;
+        }
+
+        .modal-shell {
+            opacity: 0;
+            transition: opacity 0.28s ease;
+        }
+
+        .modal-shell.modal-active {
+            opacity: 1;
+        }
+
+        .modal-shell #modal-backdrop {
+            opacity: 0;
+            transition: opacity 0.28s ease;
+        }
+
+        .modal-shell.modal-active #modal-backdrop {
+            opacity: 1;
+        }
+
+        .modal-panel {
+            background:
+                linear-gradient(180deg, rgba(255,255,255,0.965), rgba(252,249,244,0.94));
+            border: 1px solid rgba(176, 141, 87, 0.18);
+            box-shadow: 0 24px 68px rgba(0, 0, 0, 0.14);
+            backdrop-filter: blur(24px);
+            opacity: 0;
+            transform: translateY(26px) scale(0.96);
+            transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+        }
+
+        .modal-shell.modal-active .modal-panel {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-link {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .modal-link::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.38), transparent 60%);
+            pointer-events: none;
+        }
+
+        .card-glow {
+            position: absolute;
+            inset: auto -10% 58% auto;
+            width: 140px;
+            height: 140px;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(90, 130, 255, 0.18), transparent 72%);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+            pointer-events: none;
+        }
+
+        .glass-card:hover .card-glow {
+            opacity: 1;
+        }
+
+        .card-line {
+            position: absolute;
+            inset: 0;
+            border-radius: 16px;
+            border: 1px solid transparent;
+            background:
+                linear-gradient(180deg, rgba(90, 130, 255, 0.22), rgba(176, 141, 87, 0.14), transparent 78%) border-box;
+            -webkit-mask:
+                linear-gradient(#fff 0 0) padding-box,
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .card-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #1a1a1a, #b08d57);
+            box-shadow: 0 0 14px rgba(176, 141, 87, 0.25);
+        }
+
+        .number-chip {
+            background: linear-gradient(135deg, rgba(176, 141, 87, 0.12), rgba(26, 26, 26, 0.04));
+            border: 1px solid rgba(176, 141, 87, 0.16);
+        }
+
+        .hero-kicker {
+            font-size: 11px;
+            letter-spacing: 0.38em;
+            text-transform: uppercase;
+            color: rgba(26, 26, 26, 0.42);
+        }
+
+        .hero-title {
+            line-height: 1.08;
+        }
+
+        .hero-title strong {
+            display: block;
+            font-size: clamp(2.6rem, 5vw, 4.8rem);
+            letter-spacing: 0.08em;
+            color: #171717;
+            text-shadow: 0 2px 0 rgba(255,255,255,0.45), 0 10px 24px rgba(17, 17, 17, 0.14);
+            animation: titlePulse 4.4s ease-in-out infinite;
+        }
+
+        .title-glow {
+            color: #6e5731;
+            animation: titlePulse 3.6s ease-in-out infinite;
+            text-shadow: 0 1px 0 rgba(255,255,255,0.38), 0 8px 22px rgba(176, 141, 87, 0.22);
+            letter-spacing: 0.04em;
+        }
+
+        .hero-title-frame {
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-title-frame::after {
+            content: "";
+            position: absolute;
+            left: 4%;
+            right: 8%;
+            bottom: 6%;
+            height: 22px;
+            background: radial-gradient(circle, rgba(176, 141, 87, 0.18), transparent 70%);
+            filter: blur(14px);
+            pointer-events: none;
+            animation: haloFloat 4.2s ease-in-out infinite;
+        }
+
+        .collection-title {
+            position: relative;
+            display: inline-block;
+            color: #5c4727;
+            animation: titlePulse 3.4s ease-in-out infinite;
+            text-shadow: 0 1px 0 rgba(255,255,255,0.42), 0 8px 20px rgba(176, 141, 87, 0.16);
+        }
+
+        .collection-title::after {
+            content: "";
+            position: absolute;
+            left: 10%;
+            right: 10%;
+            bottom: -8px;
+            height: 18px;
+            background: radial-gradient(circle, rgba(176, 141, 87, 0.16), transparent 72%);
+            filter: blur(12px);
+            pointer-events: none;
+            animation: haloFloat 4s ease-in-out infinite;
+        }
+
+        .collection-shell {
+            text-align: center;
+            padding: 0.5rem 0 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .collection-line {
+            width: 180px;
+            height: 1px;
+            margin: 1rem auto 0;
+            background: linear-gradient(to right, transparent, rgba(176, 141, 87, 0.78), transparent);
+        }
+
+        body.theme-night {
+            background-color: #07101f;
+            color: #eef4ff;
+            background-image:
+                linear-gradient(180deg, rgba(5,10,22,0.82), rgba(7,14,30,0.9)),
+                radial-gradient(circle at 20% 20%, rgba(102, 146, 255, 0.18), transparent 18%),
+                radial-gradient(circle at 80% 14%, rgba(132, 235, 255, 0.12), transparent 16%),
+                var(--museum-bg);
+        }
+
+        body.theme-night::before {
+            background:
+                radial-gradient(circle at 16% 20%, rgba(92, 126, 255, 0.22), transparent 18%),
+                radial-gradient(circle at 82% 18%, rgba(95, 220, 255, 0.18), transparent 18%),
+                radial-gradient(circle at 50% 75%, rgba(120, 106, 255, 0.1), transparent 22%),
+                linear-gradient(180deg, rgba(5,10,22,0.78), rgba(7,14,30,0.92));
+            opacity: 0.55;
+        }
+
+        body.theme-night::after {
+            background-image:
+                linear-gradient(rgba(100, 143, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(100, 143, 255, 0.05) 1px, transparent 1px);
+        }
+
+        body.theme-night .theme-stars {
+            opacity: 1;
+        }
+
+        body.theme-night .theme-toggle {
+            background: rgba(8,16,34,0.72);
+            border-color: rgba(110, 150, 255, 0.24);
+            box-shadow: 0 18px 40px rgba(4, 10, 24, 0.36);
+            color: #eef4ff;
+        }
+
+        body.theme-night .theme-toggle-icon {
+            background: linear-gradient(135deg, rgba(94, 141, 255, 0.28), rgba(16, 28, 54, 0.9));
+            color: #9fd0ff;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 0 18px rgba(109, 161, 255, 0.18);
+        }
+
+        body.theme-night .hero-panel {
+            background: linear-gradient(180deg, rgba(8,16,34,0.76), rgba(11,22,42,0.56));
+            border-color: rgba(108, 149, 255, 0.18);
+            box-shadow: 0 28px 80px rgba(2, 8, 20, 0.32);
+        }
+
+        body.theme-night .hero-panel::before {
+            background: linear-gradient(180deg, rgba(110, 150, 255, 0.26), rgba(255,255,255,0.03), transparent 82%);
+        }
+
+        body.theme-night .museum-rule,
+        body.theme-night .collection-line {
+            background: linear-gradient(to right, transparent, rgba(125, 178, 255, 0.78), transparent);
+        }
+
+        body.theme-night .label-capsule,
+        body.theme-night .hero-kicker,
+        body.theme-night .gallery-intro,
+        body.theme-night .text-gray-400 {
+            color: rgba(220, 230, 255, 0.64) !important;
+        }
+
+        body.theme-night .hero-title strong {
+            color: #eef4ff;
+            text-shadow: 0 0 10px rgba(139, 188, 255, 0.16), 0 0 24px rgba(105, 168, 255, 0.18);
+        }
+
+        body.theme-night .gradient-text,
+        body.theme-night .title-glow,
+        body.theme-night .collection-title {
+            color: #a9d3ff;
+            text-shadow: 0 0 12px rgba(119, 180, 255, 0.18), 0 0 24px rgba(119, 180, 255, 0.24);
+        }
+
+        body.theme-night .shufa-title {
+            color: #a2c8ff;
+            text-shadow: 0 0 24px rgba(110, 165, 255, 0.28);
+        }
+
+        body.theme-night .glass-card {
+            background: linear-gradient(180deg, rgba(8,16,34,0.84), rgba(10,21,42,0.74));
+            border-color: rgba(108, 149, 255, 0.2);
+            box-shadow: 0 14px 34px rgba(4, 10, 24, 0.24);
+        }
+
+        body.theme-night .glass-card:hover {
+            border-color: rgba(140, 189, 255, 0.4);
+            box-shadow: 0 22px 48px rgba(6, 14, 34, 0.32);
+        }
+
+        body.theme-night .card-line {
+            background: linear-gradient(180deg, rgba(117, 169, 255, 0.36), rgba(116, 219, 255, 0.14), transparent 82%) border-box;
+        }
+
+        body.theme-night .card-glow {
+            background: radial-gradient(circle, rgba(116, 177, 255, 0.26), transparent 72%);
+        }
+
+        body.theme-night .number-chip,
+        body.theme-night .floating-badge {
+            background: linear-gradient(135deg, rgba(108, 149, 255, 0.16), rgba(115, 220, 255, 0.08));
+            border-color: rgba(108, 149, 255, 0.24);
+            color: #dce8ff !important;
+        }
+
+        body.theme-night .card-dot {
+            background: linear-gradient(135deg, #a7d1ff, #68a1ff);
+            box-shadow: 0 0 16px rgba(112, 176, 255, 0.38);
+        }
+
+        body.theme-night .artwork-frame {
+            border-color: rgba(108, 149, 255, 0.18);
+            background: linear-gradient(180deg, rgba(14,25,49,0.8), rgba(11,20,40,0.82));
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+        }
+
+        body.theme-night .text-gray-900,
+        body.theme-night .text-gray-700,
+        body.theme-night .text-gray-600 {
+            color: #edf3ff !important;
+        }
+
+        body.theme-night .modal-panel {
+            background: linear-gradient(180deg, rgba(8,16,34,0.96), rgba(10,20,39,0.92));
+            border-color: rgba(112, 162, 255, 0.2);
+            box-shadow: 0 26px 74px rgba(2, 8, 20, 0.42);
+        }
+
+        body.theme-night .museum-footer {
+            background: linear-gradient(180deg, rgba(4,8,20,0.98), rgba(8,14,30,0.96));
+        }
+
+        @keyframes haloFloat {
+            0%, 100% { transform: translateY(0); opacity: 0.42; }
+            50% { transform: translateY(4px); opacity: 0.72; }
+        }
+
+        .hero-note {
+            max-width: 860px;
+            line-height: 2;
+            color: rgba(26, 26, 26, 0.62);
+        }
+
+        .hero-meta {
+            border-top: 1px solid rgba(176, 141, 87, 0.16);
+            margin-top: 1.75rem;
+            padding-top: 1rem;
+        }
+
+        .gallery-intro {
+            max-width: 920px;
+            line-height: 1.95;
+            color: rgba(26, 26, 26, 0.6);
+        }
+
+        .artwork-frame {
+            position: relative;
+            padding: 0.55rem;
+            border-radius: 14px;
+            border: 1px solid rgba(176, 141, 87, 0.14);
+            background: linear-gradient(180deg, rgba(255,255,255,0.88), rgba(247,243,236,0.9));
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
+        }
+
+        .artwork-canvas {
+            position: relative;
+            min-height: 138px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.32);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 0.9rem;
+        }
+
+        .artwork-canvas::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(180deg, rgba(255,255,255,0.18), transparent 40%, rgba(0,0,0,0.06));
+            pointer-events: none;
+        }
+
+        .artwork-index {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 3rem;
+            line-height: 1;
+            color: rgba(255,255,255,0.78);
+            text-shadow: 0 8px 20px rgba(0,0,0,0.16);
+        }
+
+        .artwork-unit {
+            font-size: 10px;
+            letter-spacing: 0.34em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.75);
+        }
+
+        .artwork-caption {
+            font-size: 12px;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.92);
+            max-width: 90%;
+        }
+
+        .modal-artwork {
+            position: relative;
+            min-height: 188px;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid rgba(176, 141, 87, 0.18);
+            margin-bottom: 1.75rem;
+        }
+
+        .modal-artwork::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(255,255,255,0.16), transparent 38%, rgba(0,0,0,0.08));
+            pointer-events: none;
+        }
+
+        .modal-artwork-inner {
+            position: relative;
+            height: 100%;
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            color: rgba(255,255,255,0.95);
+        }
+
+        .modal-record {
+            font-size: 11px;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.82);
+        }
+
+        .modal-art-title {
+            font-size: 1.75rem;
+            font-weight: 800;
+            line-height: 1.25;
+            text-shadow: 0 10px 24px rgba(0,0,0,0.22);
+        }
+
+        .modal-meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .modal-meta-chip {
+            padding: 0.42rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.18);
+            font-size: 11px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .museum-footer {
+            background:
+                linear-gradient(180deg, rgba(20,20,20,0.96), rgba(30,25,18,0.92));
+            border-top: 1px solid rgba(176, 141, 87, 0.14);
+        }
+
+        .footer-rule {
+            width: 72px;
+            height: 1px;
+            background: linear-gradient(to right, rgba(176, 141, 87, 0.78), transparent);
+            margin: 0 auto;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-main {
+                align-items: center;
+                gap: 1.5rem;
+            }
+
+            .group-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .group-grid {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            .hero-panel {
+                padding: 1.25rem;
+            }
+
+            .gallery-wall {
+                padding: 0.85rem;
+            }
+
+            .hero-main {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="theme-stars" class="theme-stars"></div>
+    <button id="theme-toggle" type="button" class="theme-toggle" aria-label="切换显示模式">
+        <span class="theme-toggle-icon"><i class="fas fa-moon"></i></span>
+        <span id="theme-toggle-text" class="theme-toggle-text">黑夜星空</span>
+    </button>
+    <header class="hero-shell relative pt-12 md:pt-20 pb-8 md:pb-10">
+        <div class="container mx-auto px-6">
+            <div class="hero-panel px-2 md:px-4">
+                <div class="flex flex-wrap items-center gap-4 mb-8" data-aos="fade-down">
+                    <span class="label-capsule">在线博物馆</span>
+                    <span class="museum-rule"></span>
+                    <span class="label-capsule">数字展廊</span>
+                    <span class="museum-rule hidden md:block"></span>
+                    <span class="label-capsule hidden md:inline-block">策展典藏</span>
+                </div>
+
+                <div class="hero-body">
+                    <div class="hero-copy">
+                        <div class="hero-main">
+                            <div class="shufa-title text-7xl md:text-9xl" data-aos="fade-down">文明前景</div>
+                            <div class="hero-text text-center md:text-left" data-aos="fade-up">
+                                <p class="hero-kicker mb-4">数字典藏</p>
+                                <h1 class="hero-title hero-title-frame mb-6">
+                                    <span class="block text-gray-500 text-xl font-light italic mb-2">CHI1293 策展展览</span>
+                                    <strong>中国与世界文明</strong>
+                                    <span class="gradient-text text-2xl md:text-4xl font-black mt-3 inline-block">中国与世界文明的未来前景 (1001)</span>
+                                </h1>
+                                <p class="teacher-meta">任课教师：<strong>Maya Siqing LI</strong> · <a href="https://www.bnbu.edu.cn/faculty.htm#/mayasqli/cn" target="_blank" rel="noreferrer">个人主页</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pt-4 pb-12">
+        <div class="collection-shell" data-aos="fade-up">
+            <p class="text-xs tracking-[0.35em] uppercase text-gray-400 mb-4">展厅</p>
+            <h2 class="collection-title text-3xl md:text-5xl font-black tracking-[0.18em] uppercase">成果展示</h2>
+            <div class="collection-line"></div>
+        </div>
+
+        <div class="gallery-wall mb-6" data-aos="fade-up">
+            <div id="group-grid" class="group-grid relative z-[1]"></div>
+        </div>
+
+        <div id="group-empty" class="hidden text-center py-20 bg-white/50 rounded-xl border border-dashed border-gray-300">
+            <p class="text-gray-500">当前没有可展示的内容。<br><span class="text-xs">（暂无展品）</span></p>
+        </div>
+    </main>
+
+    <div id="group-modal" class="modal-shell modal-hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+        <div id="modal-backdrop" class="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+        <div class="modal-panel relative w-full max-w-3xl rounded-[28px] overflow-hidden p-8 md:p-10">
+            <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-r from-red-600/10 via-yellow-700/10 to-transparent pointer-events-none"></div>
+            <button id="modal-close" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 z-10">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+
+            <div class="mb-8">
+                <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <span id="modal-badge-cn" class="yinzhang text-sm"></span>
+                    <span id="modal-badge-en" class="text-sm text-gray-400 font-bold uppercase"></span>
+                    <span id="modal-member-count" class="floating-badge px-3 py-1 rounded-full text-[11px] tracking-[0.24em] uppercase text-gray-600"></span>
+                </div>
+                <p class="label-capsule mb-3">Artwork Detail</p>
+                <h2 id="modal-title" class="title-glow text-3xl md:text-4xl font-black mb-2"></h2>
+            </div>
+
+            <div id="modal-artwork" class="modal-artwork"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <a id="modal-culture" href="#" target="_blank" class="modal-link flex items-center gap-4 p-5 bg-red-50/90 rounded-2xl border border-red-100 hover:bg-red-100 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-red-500/10 text-red-600 flex items-center justify-center">
+                        <i class="fas fa-file-powerpoint text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-red-900 text-sm tracking-[0.18em] uppercase">文化作品 PPT</div>
+                        <div class="text-xs text-red-800/70 mt-1">文明主题成果材料</div>
+                    </div>
+                </a>
+                <a id="modal-ai" href="#" target="_blank" class="modal-link flex items-center gap-4 p-5 bg-teal-50/90 rounded-2xl border border-teal-100 hover:bg-teal-100 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-500/10 text-teal-600 flex items-center justify-center">
+                        <i class="fas fa-robot text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-teal-900 text-sm tracking-[0.18em] uppercase">AI 部分</div>
+                        <div class="text-xs text-teal-800/70 mt-1">技术表达与互动媒介</div>
+                    </div>
+                </a>
+            </div>
+
+            <div id="modal-intro-section" class="section-card p-5 md:p-6 mb-6">
+                <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">项目介绍</h4>
+                <p id="modal-intro" class="text-sm leading-7 text-gray-600 whitespace-pre-line"></p>
+            </div>
+
+            <div class="section-card p-5 md:p-6">
+                <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">小组成员</h4>
+                <div id="modal-members" class="flex flex-wrap gap-2"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="museum-footer py-24">
+        <div class="container mx-auto px-6 text-center">
+            <p class="label-capsule text-white/45 mb-5">数字博物馆结语</p>
+            <div class="footer-rule mb-8"></div>
+            <p class="text-[#d7c19a] font-bold tracking-[0.7em] mb-5 text-2xl">天下大同</p>
+            <p class="text-white/60 text-sm leading-8 max-w-2xl mx-auto">以数字化形式保存、陈列与讲述文明想象，让每一组成果都像一件被认真布置的馆藏作品，同时保留更强的未来展厅科技感。</p>
+            <p class="text-white/30 text-[11px] uppercase tracking-[0.32em] mt-8">天下大同 | 文明传承 | 数字博物馆版</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        const groups = [
+            { id: 1, name: '第 1 小组 / Group 1', culture_ppt: 'FE_1001_Group1_culture.pptx', ai_part: 'FE_1001_Group1_tech.pptx', description: 'Addressing Ecological Challenges Through the Unity of Heaven and Humanity', work_intro: `Group 1: Understanding Chinese Civilization from the Perspective of Global Civilizational Mutual Learning\n\nWhat if ancient ecological wisdom could help solve today's environmental crisis? Our project explores two spiritual cores of Chinese civilization: Tian Ren He Yi (天人合一), the unity of humans and nature, and Dao Fa Zi Ran (道法自然), following nature's natural order. Through cross-civilizational comparison with Indian and Indigenous traditions, historical exchanges along the Silk Road, and connections to modern challenges like climate change (SDG 13, SDG 15), we demonstrate how these philosophies offer a sustainable path forward. Powered by AI visualization, this presentation shows that harmony between humanity and nature is not just ancient wisdom, it's a blueprint for global cooperation.`, members: ['Laxmi KHATRI', 'MIRNA KHATRI', 'KU Yupin', 'Andrea Isabelle ANDRADE (Andie)', '张亦乐 Letitia'] },
+            { id: 2, name: '第 2 小组 / Group 2', culture_ppt: 'FE_1001_Group2_culture.pptx', ai_part: 'FE_1001_Group2_tech.mp4', description: '聚焦大唐盛世的包容精神。 / Focusing on the inclusive spirit of the Tang Dynasty.', work_intro: `Group 2: Harmony Without Uniformity × Human Civilization\n\nFrom the murals of Dunhuang and the Silk Road caravans to AI-generated digital humans, global media, and environmental action, civilizations continue to evolve across time and technology. Though cultures differ in language, belief, and expression, humanity has always searched for connection, understanding, and coexistence. Through AI-powered visual storytelling, our project explores how diverse civilizations can remain different — yet move forward together.`, members: ['张怡涵 Shelly', '杜一诺 Morgan', '吴佩玲 Rita', '钟致嘉 Luka', '张幽 uu'] },
+            { id: 3, name: '第 3 小组 / Group 3', culture_ppt: 'FE_1001_Group3_culture.pptx', ai_part: 'FE_1001_Group3_tech.pptx', description: '探讨儒家思想在21世纪的普世价值。 / Discussing the universal value of Confucianism in the 21st century.', work_intro: `Group 3: Can an ancient Chinese philosophy of order and harmony still guide a world fractured by division, polarization, and fragmentation?\n\nRooted in China's millennia-old li-yue (ritual and music) tradition—where ritual structures order and music fosters unity—our project explores how this core Chinese concept shaped Chinese civilization and resonates with global ideals of balance, community, and collective flourishing. Using See Dance 2.0, an AI-powered tool for visual storytelling and cross-cultural simulation, we bring this ancient wisdom to life through interactive narratives, dynamic case studies, and immersive dialogue. From ritual as social architecture to music as emotional resonance, See Dance helps us bridge East and West, transforming classical philosophy into a living, shareable vision of human flourishing—one where order and harmony are not relics, but remedies.`, members: ['董楚卿 Christina', '何一方 Kevin', '张思遥 siyao', '梁凯杰 Jacky', '叶家瑜 shelly', '熊茹雪 loria'] },
+            { id: 4, name: '第 4 小组 / Group 4', culture_ppt: 'FE_1001_Group4_culture.pptx', ai_part: 'FE_1001_Group4_tech.pptx', description: 'AI 技术如何重塑艺术创作的边界。 / How AI technology reshapes the boundaries of artistic creation.', work_intro: `Group 4: “Upholding Integrity and Innovation” (守正创新)\n\nThe concept of “upholding integrity and innovation” (守正创新), rooted in the synergy of constancy and change, contrasts with the Western opposition between tradition and modernity by embodying organic harmony. Historically, it guided reformers from Wei Yuan to Zhang Zhidong and even Matteo Ricci in adapting orthodoxy to new contexts. Today, it evolves into “upholding foundational tenets while breaking new ground,” reflected in the integration of Marxism with Chinese culture and the vision of a shared future. This dynamic balance addresses global crises of identity fragmentation and technological disruption.`, members: ['陈思羽 Queenie', 'XU Nancy', '王一淳 Wang Yichun', '陈昕言 Iris', '励宗译 Eggy', '张苏寒', '王梓彤 Zitong'] },
+            { id: 5, name: '第 5 小组 / Group 5', culture_ppt: 'FE_1001_Group5_culture.pptx', ai_part: 'FE_1001_Group5_tech.pptx', description: '地理大发现时代的全球视野再思考。 / Rethinking the global perspective of the Age of Discovery.', work_intro: `Group 5: The Doctrine of the Mean in Global Civilizational Exchange\n\nCan an ancient philosophy of balance still guide a world shaped by conflict, inequality, and rapid change? Powered by n8n and multimedia storytelling, our project explores how The Doctrine of the Mean shaped Chinese civilization and connected with the Golden Mean and the Buddhist Middle Way across cultures. Through interactive AI-generated videos, personality tests, and real-world case studies, we reveal how this ancient philosophy still offers practical wisdom for sustainability, justice, and global cooperation in the modern world.`, members: ['韩佳谕 Molinda', '陈果 Chloe', '苗欣雨 Mia', '李宣怡 hanghang', '王振宇 crystal'] },
+            { id: 6, name: '第 6 小组 / Group 6', culture_ppt: 'FE_1001_Group6_culture.pptx', ai_part: 'FE_1001_Group6_tech.pptx', description: '看沟通媒介如何改变人类认知。 / How communication media change human cognition.', work_intro: `Group 6: Kindness and Thought — A Dialogue Between Confucius and Socrates in the AI Age\n\nCan ancient wisdom still guide humanity in an age shaped by algorithms and digital technology? Powered by LivePortrait and ComfyUI, our group project brings Confucius and Socrates into a new civilizational dialogue through AI-generated digital humans. By comparing Confucian “Ren” with Socratic questioning, we explore how benevolence, moral responsibility, self-examination, and rational reflection can help civilizations endure, communicate, and renew themselves across time. From the Silk Road to the digital age, our project shows that technology should not replace traditional civilization, but become a new bridge for mutual learning, ethical care, and global understanding.`, members: ['林豪辰 Lin HaoChen', '樊屹达 Fan Yida', '陈之博 Karl.Raysond', '杨盛钦 YangShengqin', '来璋森 charles'] },
+            { id: 7, name: '第 7 小组 / Group 7', culture_ppt: 'FE_1001_Group7_culture.pptx', ai_part: 'FE_1001_Group7_tech.pptx', description: '可持续发展与东方建筑美学的有机结合。 / The organic combination of sustainable development and Eastern architectural aesthetics.', work_intro: `Group 7: “Rectifying and Improving” (修齐治平)\n\nThe concept of “rectifying and improving” (修齐治平), originating from Han Yu, contrasts with Greek rationality and Hebrew transcendence by embodying Chinese organic integrity. Historically, it guided scholar-officials from Han Yu to Xu Guangqi and even missionaries like Matteo Ricci within China’s governance framework. Today, it evolves into “leaving no one behind,” reflected in common prosperity and a shared future for mankind. This holistic, relation-based governance complements other civilizations and addresses global crises. Modern AI tools, such as Coze-created debate agents between Socrates and Confucius, further present these ideas digitally.`, members: ['刘悦 Elaine', '宋雨蒙 Teresa', '杜耀宸 Alex', '吕若冰 Nichole', '原子懿 Tony Stark'] },
+            { id: 8, name: '第 8 小组 / Group 8', culture_ppt: 'FE_1001_Group8_culture.pptx', ai_part: 'FE_1001_Group8_tech.pptx', description: '传统社交礼仪在数字化社交中的演变。 / The evolution of traditional social etiquette in digital social networking.', work_intro: `Group 8: The World Belongs to All: Tian Xia Wei Gong — A 2,500-Year Blueprint for Tomorrow's World\n\nWhat if ancient Chinese wisdom could solve the crises of our time? Powered by OpenClaw, our group project journeys from Confucius's "Book of Rites" through Sun Yat-sen's revolution to the modern "Community with Shared Future." Discover how the ancient ideal of "Tian Xia Wei Gong "universal care, shared prosperity, and meritocratic governance offers bold answers to climate change, pandemics, and global inequality. The future of cooperation is written in the past.`, members: ['石众玉 stone', '李少杰 Lee', '赵浩同 Garfield', '赵文凯 Casy', '吴承博 Michal', '黄冠举 Stan Lee'] },
+            { id: 9, name: '第 9 小组 / Group 9', culture_ppt: 'FE_1001_Group9_culture.pptx', ai_part: 'FE_1001_Group9_tech.pptx', description: '从“天人合一”看全球环境保护。 / Global environmental protection from the perspective of "Unity of Heaven and Man".', work_intro: `Group 9: “Sheng Sheng Bu Xi” 生生不息\n\nRooted in endless vitality and continuous growth, the idea of “Sheng Sheng Bu Xi” (Life Everlasting) is like a great river that runs without interruption from its source to the sea. Unlike civilizations that rise and fall in cycles, it carries forward traditions while embracing change, maintaining steady evolution over thousands of years. It thrives through dialogue and exchange with other civilizations, absorbing wisdom without losing its roots. Today, this spirit of sustained renewal guides modern innovation, providing steady values and dynamic energy for technological development, global cooperation, and the long-term progress of humanity.`, members: ['BAZARBAYEV ANSAR (Ansar)', '姜蕴珈 Peggy', '连吉儿 Jillian', 'Palina SAKAVA (Polina)'] },
+            { id: 10, name: '第 10 小组 / Group 10', culture_ppt: 'FE_1001_Group10_culture.pptx', ai_part: 'FE_1001_Group10_tech.pptx', description: '中国传统乐器与西洋交响乐的跨时空协奏。 / Cross-temporal concerto of traditional Chinese instruments and Western symphony.', work_intro: `Group 10: “Yi and Li Debate (义利之辨)”\n\nHow should businesses and individuals balance profit with moral responsibility? Rooted in the ancient Confucian concept of Yi (righteousness) and Li (interest), our project explores how Chinese civilization's core wisdom addresses one of today's most pressing ethical tensions. Through AI-generated visual narratives and cross-cultural comparison (China, US, UK), we show that the Yi-Li debate is not a choice between two opposites, but a dynamic balance. From corporate layoffs to ESG investing, from Confucius to Adam Smith, our project reveals that modern global governance is moving from "profit-only" to "ethical balance" and ancient Chinese thought lights the way.`, members: ['叶雨彤 Ye zi', '乔瀚祺 Joe', '冯舒然 Sunny', '钟蕴程 Koko', '姜志恒 Jiang'] }
+        ];
+        const THEME_STORAGE_KEY = 'museum-display-theme';
+
+        function buildLink(path) {
+            return path && path !== '#' ? path : '#';
+        }
+
+        function setLinkState(element, path) {
+            const enabled = path && path !== '#';
+            if (enabled && String(path).startsWith('file:///')) {
+                element.href = String(path).replace(/ /g, '%20');
+            } else {
+                element.href = enabled ? encodeURI(path) : '#';
+            }
+            element.classList.toggle('opacity-50', !enabled);
+            element.classList.toggle('pointer-events-none', !enabled);
+        }
+
+        function buildArtworkTone(id) {
+            const tones = [
+                'background: linear-gradient(135deg, #6d5b43 0%, #b39565 48%, #e0cfaa 100%);',
+                'background: linear-gradient(135deg, #26303a 0%, #5c7184 52%, #c9d5df 100%);',
+                'background: linear-gradient(135deg, #4b2f2f 0%, #986566 52%, #e3c8bf 100%);',
+                'background: linear-gradient(135deg, #203632 0%, #4f7d74 52%, #cae3db 100%);',
+                'background: linear-gradient(135deg, #2e2b38 0%, #67607d 54%, #d7d2e7 100%);'
+            ];
+            return tones[(Math.max(1, id) - 1) % tones.length];
+        }
+
+        function createStars() {
+            const stars = document.getElementById('theme-stars');
+            stars.innerHTML = '';
+
+            for (let i = 0; i < 28; i += 1) {
+                const star = document.createElement('span');
+                const size = Math.random() * 3 + 1;
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.left = `${Math.random() * 100}%`;
+                star.style.top = `${Math.random() * 100}%`;
+                star.style.animationDuration = `${8 + Math.random() * 10}s, ${2.4 + Math.random() * 2.4}s`;
+                star.style.animationDelay = `${Math.random() * 5}s, ${Math.random() * 2}s`;
+                stars.appendChild(star);
+            }
+        }
+
+        function updateThemeButton() {
+            const isNight = document.body.classList.contains('theme-night');
+            const buttonText = document.getElementById('theme-toggle-text');
+            const buttonIcon = document.querySelector('#theme-toggle .theme-toggle-icon i');
+
+            buttonText.textContent = isNight ? '山水展厅' : '黑夜星空';
+            buttonIcon.className = isNight ? 'fas fa-sun' : 'fas fa-moon';
+        }
+
+        function applyTheme(theme) {
+            document.body.classList.toggle('theme-night', theme === 'night');
+            localStorage.setItem(THEME_STORAGE_KEY, theme);
+            updateThemeButton();
+        }
+
+        function toggleTheme() {
+            const nextTheme = document.body.classList.contains('theme-night') ? 'day' : 'night';
+            applyTheme(nextTheme);
+        }
+
+        function loadImage(src, timeoutMs = 1200) {
+            return new Promise((resolve) => {
+                const img = new Image();
+                let timer = null;
+                const done = (ok) => {
+                    if (timer) {
+                        clearTimeout(timer);
+                    }
+                    resolve(ok);
+                };
+                timer = setTimeout(() => done(false), timeoutMs);
+                img.onload = () => done(true);
+                img.onerror = () => done(false);
+                img.src = src;
+            });
+        }
+
+        async function setMuseumBackground() {
+            const fileName = 'NQLn0EvA8S.jpg';
+            const candidates = [
+                fileName,
+                `./${fileName}`,
+                `../${fileName}`,
+                `/${fileName}`,
+                'file:///C:/Users/Administrator/Desktop/web-project(4)/web-project/NQLn0EvA8S.jpg'
+            ];
+
+            for (const candidate of candidates) {
+                const ok = await loadImage(candidate);
+                if (ok) {
+                    document.documentElement.style.setProperty('--museum-bg', `url("${candidate}")`);
+                    return;
+                }
+            }
+        }
+
+        function renderGroups() {
+            const grid = document.getElementById('group-grid');
+            const empty = document.getElementById('group-empty');
+
+            if (!Array.isArray(groups) || groups.length === 0) {
+                grid.innerHTML = '';
+                empty.classList.remove('hidden');
+                return;
+            }
+
+            empty.classList.add('hidden');
+            grid.innerHTML = groups.map((group) => {
+                const name = group.name ? group.name.split(' / ')[0] : '未命名小组';
+                const description = group.description ? group.description.split(' / ')[0] : '暂无简介';
+                const englishName = group.name && group.name.includes(' / ') ? group.name.split(' / ')[1] : `Group ${group.id}`;
+                const memberCount = Array.isArray(group.members) ? group.members.length : 0;
+                const artworkTone = buildArtworkTone(group.id);
+                return `
+                    <button
+                        type="button"
+                        class="glass-card p-6 cursor-pointer flex flex-col h-full hover:border-red-500 relative group text-left w-full"
+                        data-group-id="${group.id}"
+                        data-aos="fade-up"
+                        data-aos-delay="${group.id * 50}"
+                    >
+                        <span class="card-glow"></span>
+                        <span class="card-line"></span>
+                        <div class="flex items-start justify-between gap-3 mb-5">
+                            <div class="flex items-center gap-3">
+                                <span class="card-dot"></span>
+                                <span class="yinzhang text-xs">第 ${group.id} 小组</span>
+                            </div>
+                            <span class="number-chip px-3 py-1 rounded-full text-[11px] text-gray-700 font-bold tracking-[0.18em] uppercase">${englishName}</span>
+                        </div>
+                        <div class="artwork-frame mb-5">
+                            <div class="artwork-canvas" style="${artworkTone}">
+                                <div class="artwork-unit">Gallery Unit ${String(group.id).padStart(2, '0')}</div>
+                                <div class="artwork-index">${String(group.id).padStart(2, '0')}</div>
+                                <div class="artwork-caption">${name}</div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="text-[11px] uppercase tracking-[0.28em] text-gray-400 mb-2">Gallery Label</div>
+                            <h3 class="text-xl font-black text-gray-900 leading-snug">${name}</h3>
+                        </div>
+                        <div class="mt-auto pt-5 flex items-center justify-between">
+                            <div class="text-[11px] tracking-[0.24em] uppercase text-gray-400">${memberCount} 名成员</div>
+                            <div class="flex items-center text-red-600 text-xs font-bold transition-opacity">
+                                <span>点击查看详情</span>
+                                <i class="fas fa-arrow-right ml-2 text-[10px]"></i>
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+
+            document.querySelectorAll('[data-group-id]').forEach((card) => {
+                card.addEventListener('click', () => {
+                    const groupId = Number(card.getAttribute('data-group-id'));
+                    const group = groups.find((item) => item.id === groupId);
+                    if (group) {
+                        openModal(group);
+                    }
+                });
+            });
+        }
+
+        let modalTimer = null;
+
+        function escapeHtml(value) {
+            return String(value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function openModal(group) {
+            const parts = group.name ? group.name.split(' / ') : ['未命名小组', ''];
+            const modal = document.getElementById('group-modal');
+            document.getElementById('modal-badge-cn').textContent = parts[0] || '';
+            document.getElementById('modal-badge-en').textContent = parts[1] || '';
+            document.getElementById('modal-title').textContent = parts[0] || group.name || '';
+
+            setLinkState(document.getElementById('modal-culture'), buildLink(group.culture_ppt));
+            setLinkState(document.getElementById('modal-ai'), buildLink(group.ai_part));
+
+            const members = Array.isArray(group.members) ? group.members : [];
+            document.getElementById('modal-member-count').textContent = `${members.length} 名成员`;
+            const intro = (group.work_intro || group.workIntro || group.intro || '').trim();
+            document.getElementById('modal-intro').textContent = intro;
+            document.getElementById('modal-intro-section').classList.toggle('hidden', !intro);
+            document.getElementById('modal-artwork').innerHTML = `
+                <div class="modal-artwork-inner" style="${buildArtworkTone(group.id)}">
+                    <div>
+                        <div class="modal-record">Archive Record ${String(group.id).padStart(2, '0')}</div>
+                        <div class="modal-art-title mt-3">${parts[0] || group.name || ''}</div>
+                    </div>
+                    <div class="modal-meta-bar">
+                        <span class="modal-meta-chip">${parts[1] || `Group ${group.id}`}</span>
+                        <span class="modal-meta-chip">${members.length} 名成员</span>
+                        <span class="modal-meta-chip">数字典藏</span>
+                    </div>
+                </div>
+            `;
+            const membersContainer = document.getElementById('modal-members');
+            membersContainer.innerHTML = members.map((member) => {
+                const name = typeof member === 'string' ? member : (member && member.name ? member.name : '');
+                return `
+                    <span class="px-3 py-2 bg-white/85 border border-gray-200 text-gray-700 text-xs rounded-full shadow-sm">${escapeHtml(name)}</span>
+                `;
+            }).join('');
+
+            if (modalTimer) {
+                clearTimeout(modalTimer);
+            }
+
+            modal.classList.remove('modal-hidden');
+            requestAnimationFrame(() => {
+                modal.classList.add('modal-active');
+            });
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('group-modal');
+            modal.classList.remove('modal-active');
+
+            if (modalTimer) {
+                clearTimeout(modalTimer);
+            }
+
+            modalTimer = setTimeout(() => {
+                modal.classList.add('modal-hidden');
+            }, 320);
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            createStars();
+            renderGroups();
+            setMuseumBackground();
+            applyTheme(localStorage.getItem(THEME_STORAGE_KEY) === 'night' ? 'night' : 'day');
+
+            document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
+            document.getElementById('modal-close').addEventListener('click', closeModal);
+            document.getElementById('modal-backdrop').addEventListener('click', closeModal);
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape') {
+                    closeModal();
+                }
+            });
+
+            if (typeof AOS !== 'undefined') {
+                AOS.init({
+                    duration: 800,
+                    once: true,
+                    disable: 'mobile'
+                });
+                AOS.refresh();
+            }
+        });
+    </script>
+</body>
+</html>
