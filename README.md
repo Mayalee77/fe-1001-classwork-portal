@@ -1,29 +1,8 @@
-# Flask Web Project
+# CHI1293 FE 1001 Classwork Portal / 中国与世界文明的未来前景 (1001)
 
-这是一个为您新创建的 Web 项目，使用了 Python 的 Flask 框架和 Tailwind CSS 前端。
+CHI1293 The Future Prospects of Chinese and World Civilization (1001)
 
-## 目录结构
-- `app.py`: Flask 后端逻辑
-- `templates/`: 存放 HTML 模板
-- `static/`: 存放静态资源（如 CSS, JS, 图片）
-- `requirements.txt`: 项目依赖列表
+## 访问地址 / Live Links
 
-## 如何运行
-
-1. **安装依赖**：
-   建议在虚拟环境中运行：
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-2. **启动应用**：
-   ```bash
-   python app.py
-   ```
-
-3. **访问网页**：
-   打开浏览器访问 `http://127.0.0.1:5000/`
-
-## 技术栈
-- **后端**: Flask (Python)
-- **前端**: HTML5, Tailwind CSS (via CDN), Font Awesome
+- English version（英文版）: https://mayalee77.github.io/fe-1001-classwork-portal/
+- 中文版（Chinese version）: https://mayalee77.github.io/fe-1001-classwork-portal/index-cn.html
